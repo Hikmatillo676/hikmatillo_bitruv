@@ -3,9 +3,8 @@ import planeImg from '../assets/images/esp32_aircraft_drone_1786876566280.jpg';
 import lineFollowerImg from '../assets/images/line_follower_robot_1786876580080.jpg';
 import roboWarImg from '../assets/images/robo_war_battlebot_1786876593175.jpg';
 import roboSumoImg from '../assets/images/robo_sumo_wedge_1786876608251.jpg';
-import hikmatilloBadgeImg from '../assets/images/hikmatillo_exact_badge_1786878046399.jpg';
-
-export { hikmatilloBadgeImg };
+import hikmatillo from "../assets/images/hikmatillo.jpg";
+export { hikmatillo };
 
 export const HERO_TAGS = [
   'ROBOTICS',
