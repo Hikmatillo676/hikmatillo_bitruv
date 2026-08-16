@@ -1,0 +1,7 @@
+{
+  "name": "Hikmatillo Robotics",
+  "description": "Professional robotics & aerospace engineering portfolio showcasing Line Follower, Robo War, Robo Sumo, and ESP32 Drone/Aircraft projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
